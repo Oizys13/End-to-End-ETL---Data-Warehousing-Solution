@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="_14c2oP1eEe63FIzh1Iir9A" name="repository.metadataGenericSchema" dataPackage="_14c2of1eEe63FIzh1Iir9A"/>
+  <TalendMetadata:GenericPackage xmi:id="_14c2of1eEe63FIzh1Iir9A" name="repository.metadataGenericSchema" dataManager="_14c2oP1eEe63FIzh1Iir9A">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_14c2ov1eEe63FIzh1Iir9A" id="_teIVsP1eEe63FIzh1Iir9A" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_14c2o_1eEe63FIzh1Iir9A" name="CD_SOUS_CATEGORIE" label="CD_SOUS_CATEGORIE" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_14c2pP1eEe63FIzh1Iir9A" name="LB_SOUS_CATEGORIE" label="LB_SOUS_CATEGORIE" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_14c2pf1eEe63FIzh1Iir9A" name="CD_CATEGORIE" label="CD_CATEGORIE" talendType="id_String"/>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>

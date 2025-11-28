@@ -1,0 +1,49 @@
+{
+  "itemId" : "_6uHecCKUEe-lG-nq98z9Dg",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "__2dxMP1ZEe63FIzh1Iir9A",
+    "parameterList" : [ {
+      "id" : "_mas2lv1bEe63FIzh1Iir9A",
+      "name" : "additionalParam"
+    }, {
+      "id" : "_mas2kf1bEe63FIzh1Iir9A",
+      "name" : "database"
+    }, {
+      "id" : "_mas2lf1bEe63FIzh1Iir9A",
+      "name" : "password"
+    }, {
+      "id" : "_mas2kv1bEe63FIzh1Iir9A",
+      "name" : "port"
+    }, {
+      "id" : "_mas2k_1bEe63FIzh1Iir9A",
+      "name" : "schema_ods"
+    }, {
+      "id" : "_mas2kP1bEe63FIzh1Iir9A",
+      "name" : "ServerName"
+    }, {
+      "id" : "_mas2lP1bEe63FIzh1Iir9A",
+      "name" : "utilisateur"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_sIdqoP1bEe63FIzh1Iir9A",
+    "parameterList" : [ {
+      "id" : "_mas2k_1bEe63FIzh1Iir9A",
+      "name" : "schema_param"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_EsrAQP1cEe63FIzh1Iir9A",
+    "parameterList" : [ {
+      "id" : "_EtA-g_1cEe63FIzh1Iir9A",
+      "name" : "encoding"
+    }, {
+      "id" : "_EtA-gv1cEe63FIzh1Iir9A",
+      "name" : "Fieldseparator"
+    }, {
+      "id" : "_EtA-gf1cEe63FIzh1Iir9A",
+      "name" : "projectFolder"
+    } ]
+  } ]
+}

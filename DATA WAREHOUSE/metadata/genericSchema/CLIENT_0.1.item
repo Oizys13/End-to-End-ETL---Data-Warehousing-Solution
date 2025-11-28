@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="_VO8_cP1fEe63FIzh1Iir9A" name="repository.metadataGenericSchema" dataPackage="_VO8_cf1fEe63FIzh1Iir9A"/>
+  <TalendMetadata:GenericPackage xmi:id="_VO8_cf1fEe63FIzh1Iir9A" name="repository.metadataGenericSchema" dataManager="_VO8_cP1fEe63FIzh1Iir9A">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_VO8_cv1fEe63FIzh1Iir9A" id="_DAj8YP1fEe63FIzh1Iir9A" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VO8_c_1fEe63FIzh1Iir9A" name="ID_CLINET" label="ID_CLINET" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VO8_dP1fEe63FIzh1Iir9A" name="NOM_CLIENT" label="NOM_CLIENT" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VO8_ev1fEe63FIzh1Iir9A" name="PRENOM_CLIENT" label="PRENOM_CLIENT" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VO8_df1fEe63FIzh1Iir9A" name="CD_POSTAL_CLIENT" label="CD_POSTAL_CLIENT" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VO8_dv1fEe63FIzh1Iir9A" name="VILLE_CLIENT" label="VILLE_CLIENT" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VO8_d_1fEe63FIzh1Iir9A" name="PAYS_CLIENT" label="PAYS_CLIENT" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VO8_eP1fEe63FIzh1Iir9A" name="REGION_CLIENT" label="REGION_CLIENT" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VO8_ef1fEe63FIzh1Iir9A" name="CD_TYPE_CLIENT" label="CD_TYPE_CLIENT" talendType="id_String"/>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>

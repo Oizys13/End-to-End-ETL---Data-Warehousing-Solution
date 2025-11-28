@@ -1,0 +1,55 @@
+[ {
+  "baseItem" : {
+    "id" : "_6uHecCKUEe-lG-nq98z9Dg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_EsrAQP1cEe63FIzh1Iir9A",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "__2dxMP1ZEe63FIzh1Iir9A",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_sIdqoP1bEe63FIzh1Iir9A",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_YrWOkCKSEe-lG-nq98z9Dg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_YrWOkCKSEe-lG-nq98z9Dg - ODS_CATEGORIE",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_lC85IP1eEe63FIzh1Iir9A - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_khIi0ArCEe-ulIU3IW7kjQ",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_sIdqoP1bEe63FIzh1Iir9A",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "built-in",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_YrWOkCKSEe-lG-nq98z9Dg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "customCode",
+    "version" : "Latest",
+    "type" : "routine"
+  } ]
+} ]
